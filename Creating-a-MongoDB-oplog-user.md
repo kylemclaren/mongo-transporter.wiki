@@ -9,7 +9,7 @@ $ mongo -u YourExistingAdminUserName -p YourExistingAdminPassword mongo-server-1
 ```
 Now run the following command to make an oplogger user with the ability to read collections in the local database.
 
-If you are using Mongo 2.6 (though see the "Note for Mongo 2.6 users" below if you are running Meteor 1.0.3.1 or earlier):
+If you are using Mongo 2.6:
 
 ```sh
 cluster:PRIMARY> db.createUser({user: "oplogger", pwd: "PasswordForOplogger", roles: [{role: "read", db: "local"}]})
